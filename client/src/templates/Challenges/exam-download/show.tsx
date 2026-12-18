@@ -3,7 +3,6 @@ import { graphql } from 'gatsby';
 import Helmet from 'react-helmet';
 import {
   Button,
-  Callout,
   Dropdown,
   MenuItem,
   Spacer,
@@ -83,7 +82,6 @@ function ExamPrerequisites({
   completedChallenges,
   challenges
 }: ExamPrerequisitesProps) {
-  const { t } = useTranslation();
   const getExamsQuery = examAttempts.useGetExamsQuery();
   const examIdsQuery = examAttempts.useGetExamIdsByChallengeIdQuery(id);
 
@@ -124,11 +122,7 @@ function ExamPrerequisites({
   });
 
   if (missingPrerequisites.length < 1) {
-    return (
-      <Callout className='exam-qualified' variant='note' label={t('misc.note')}>
-        <p>{t('learn.exam.qualified')}</p>
-      </Callout>
-    );
+    return null;
   }
 
   return <MissingPrerequisites missingPrerequisites={missingPrerequisites} />;
