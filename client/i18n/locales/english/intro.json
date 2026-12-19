@@ -10724,6 +10724,12 @@
           "In this workshop you will implement classes and objects by building an email simulator that simulates sending, receiving, and managing emails between different users."
         ]
       },
+      "lab-budget-app-v2": {
+        "title": "Build a Budget App",
+        "intro": [
+          "In this lab, you will build a budget app with an iterable category class, formatted statements, and spending summaries."
+        ]
+      },
       "review-classes-and-objects-v2": {
         "title": "Classes and Objects Review",
         "intro": [
@@ -10735,12 +10741,6 @@
         "title": "Classes and Objects Quiz",
         "intro": [
           "Test what you've learned about classes and objects in Python with this quiz."
-        ]
-      },
-      "lab-budget-app": {
-        "title": "Build a Budget App",
-        "intro": [
-          "In this lab you will build a budget app and practice creating a class and methods for that class."
         ]
       },
       "lecture-understanding-object-oriented-programming-and-encapsulation": {
@@ -11059,7 +11059,7 @@
           "Review the concepts of recursion, base cases, and the call stack."
         ]
       },
-      "quiz-recursion-python-v2": {
+      "quiz-recursion-python": {
         "title": "Recursion Quiz",
         "intro": [
           "Test your understanding of recursion, base cases, and the call stack."
@@ -11138,6 +11138,12 @@
           "In this lab, you will add preorder, postorder, and level-order traversal methods to a binary search tree."
         ]
       },
+      "lab-binary-tree-inverter": {
+        "title": "Build a Binary Tree Inverter",
+        "intro": [
+          "In this lab, you will create a function that mirrors a binary tree by swapping the left and right children of every node."
+        ]
+      },
       "lecture-understanding-priority-queues-and-heaps": {
         "title": "Understanding Priority Queues and Heaps",
         "intro": [
@@ -11192,7 +11198,7 @@
           "In this lab, you will plan which shifts to work to earn the most pay, using dynamic programming."
         ]
       },
-      "review-dynamic-programming": {
+      "review-dynamic-programming-v2": {
         "title": "Dynamic Programming Review",
         "intro": [
           "Before you're quizzed on dynamic programming, you should review what you've learned about it."
