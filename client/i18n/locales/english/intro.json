@@ -11215,6 +11215,18 @@
           "In this lab, you will build a max heap with methods to insert values, remove the largest value, and peek at the root."
         ]
       },
+      "lab-priority-queue-python": {
+        "title": "Build a Priority Queue",
+        "intro": [
+          "In this lab, you will build a priority queue using a max heap and preserve insertion order for items with equal priorities."
+        ]
+      },
+      "lab-heap-sort": {
+        "title": "Implement the Heap Sort Algorithm",
+        "intro": [
+          "In this lab, you will implement heap sort to sort a list in place using a max heap."
+        ]
+      },
       "review-non-linear-data-structures": {
         "title": "Non-Linear Data Structures Review",
         "intro": [
